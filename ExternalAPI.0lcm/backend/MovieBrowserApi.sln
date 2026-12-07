@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MovieBrowserApi", "MovieBrowserApi\MovieBrowserApi.csproj", "{7C45648F-9FE7-4CC4-84A0-49EE54A01482}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MovieBrowserApi.Tests", "MovieBrowserApi.Tests\MovieBrowserApi.Tests.csproj", "{FE13633D-4932-4E2D-9DFD-A14A8685FF44}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7C45648F-9FE7-4CC4-84A0-49EE54A01482}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7C45648F-9FE7-4CC4-84A0-49EE54A01482}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7C45648F-9FE7-4CC4-84A0-49EE54A01482}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7C45648F-9FE7-4CC4-84A0-49EE54A01482}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FE13633D-4932-4E2D-9DFD-A14A8685FF44}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FE13633D-4932-4E2D-9DFD-A14A8685FF44}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FE13633D-4932-4E2D-9DFD-A14A8685FF44}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FE13633D-4932-4E2D-9DFD-A14A8685FF44}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

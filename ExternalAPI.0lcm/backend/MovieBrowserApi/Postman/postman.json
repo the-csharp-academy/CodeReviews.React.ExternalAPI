@@ -1,0 +1,504 @@
+{
+  "info": {
+    "_postman_id": "208077ce-62e8-4f26-ac77-6f31df9ca00f",
+    "name": "API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "52915538"
+  },
+  "item": [
+    {
+      "name": "GET requests",
+      "item": [
+        {
+          "name": "GET all movies",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{localhost}}/api/movies",
+              "host": [
+                "{{localhost}}"
+              ],
+              "path": [
+                "api",
+                "movies"
+              ],
+              "query": [
+                {
+                  "key": "PageNumber",
+                  "value": "",
+                  "description": "The index number for the page of results to return. Defaults to 1",
+                  "type": "text",
+                  "disabled": true
+                },
+                {
+                  "key": "PageSize",
+                  "value": "",
+                  "description": "The amount of results to return for each page. Defaults to 10",
+                  "type": "text",
+                  "disabled": true
+                },
+                {
+                  "key": "SearchTerm",
+                  "value": "",
+                  "description": "The term to search by. if not null the API will only return results either matching or containing the search term. Defaults to null",
+                  "type": "text",
+                  "disabled": true
+                }
+              ]
+            },
+            "description": "Returns either a 404 not found result or a 200 OK object result with a paginated response"
+          },
+          "response": [
+            {
+              "name": "200 OK Normal",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{localhost}}/api/movies?PageNumber=1&PageSize=10",
+                  "host": [
+                    "{{localhost}}"
+                  ],
+                  "path": [
+                    "api",
+                    "movies"
+                  ],
+                  "query": [
+                    {
+                      "key": "PageNumber",
+                      "value": "1",
+                      "description": "The index number for the page of results to return. Defaults to 1",
+                      "type": "text"
+                    },
+                    {
+                      "key": "PageSize",
+                      "value": "10",
+                      "description": "The amount of results to return for each page. Defaults to 10",
+                      "type": "text"
+                    },
+                    {
+                      "key": "SearchTerm",
+                      "value": "",
+                      "description": "The term to search by. if not null the API will only return results either matching or containing the search term. Defaults to null",
+                      "type": "text",
+                      "disabled": true
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Date",
+                  "value": "Fri, 27 Nov 2026 19:46:24 GMT"
+                },
+                {
+                  "key": "Server",
+                  "value": "Kestrel"
+                },
+                {
+                  "key": "Transfer-Encoding",
+                  "value": "chunked"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"data\": [\n        {\n            \"title\": \"12 Angry Men\",\n            \"imageUrl\": \"http://localhost:5000/images/movies/12_angry_men.jpg\"\n        },\n        {\n            \"title\": \"Fight Club\",\n            \"imageUrl\": \"http://localhost:5000/images/movies/fight_club.jpg\"\n        },\n        {\n            \"title\": \"Forrest Gump\",\n            \"imageUrl\": \"http://localhost:5000/images/movies/forrest_gump.jpg\"\n        },\n        {\n            \"title\": \"Inception\",\n            \"imageUrl\": \"http://localhost:5000/images/movies/inception.jpg\"\n        },\n        {\n            \"title\": \"Pulp Fiction\",\n            \"imageUrl\": \"http://localhost:5000/images/movies/pulp_fiction.jpg\"\n        },\n        {\n            \"title\": \"Schindler's List\",\n            \"imageUrl\": \"http://localhost:5000/images/movies/schindlers_list.jpg\"\n        },\n        {\n            \"title\": \"Star wars: Episode V -  The Empire Strikes Back\",\n            \"imageUrl\": \"http://localhost:5000/images/movies/star_wars_episode_v_the_empire_strikes_back.jpg\"\n        },\n        {\n            \"title\": \"The Dark Knight\",\n            \"imageUrl\": \"http://localhost:5000/images/movies/the_dark_knight.jpg\"\n        },\n        {\n            \"title\": \"The Godfather\",\n            \"imageUrl\": \"http://localhost:5000/images/movies/the_godfather.jpg\"\n        },\n        {\n            \"title\": \"The Godfather Part II\",\n            \"imageUrl\": \"http://localhost:5000/images/movies/the_godfather_part_ii.jpg\"\n        }\n    ],\n    \"pageNumber\": 1,\n    \"pageSize\": 10,\n    \"totalRecords\": 15,\n    \"totalPages\": 2\n}"
+            },
+            {
+              "name": "200 OK W/ Search Filter",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{localhost}}/api/movies?SearchTerm=godfather",
+                  "host": [
+                    "{{localhost}}"
+                  ],
+                  "path": [
+                    "api",
+                    "movies"
+                  ],
+                  "query": [
+                    {
+                      "key": "PageNumber",
+                      "value": null,
+                      "description": "The index number for the page of results to return. Defaults to 1",
+                      "type": "text",
+                      "disabled": true
+                    },
+                    {
+                      "key": "PageSize",
+                      "value": null,
+                      "description": "The amount of results to return for each page. Defaults to 10",
+                      "type": "text",
+                      "disabled": true
+                    },
+                    {
+                      "key": "SearchTerm",
+                      "value": "godfather",
+                      "description": "The term to search by. if not null the API will only return results either matching or containing the search term. Defaults to null",
+                      "type": "text"
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Date",
+                  "value": "Fri, 27 Nov 2026 19:47:51 GMT"
+                },
+                {
+                  "key": "Server",
+                  "value": "Kestrel"
+                },
+                {
+                  "key": "Transfer-Encoding",
+                  "value": "chunked"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"data\": [\n        {\n            \"title\": \"The Godfather\",\n            \"imageUrl\": \"http://localhost:5000/images/movies/the_godfather.jpg\"\n        },\n        {\n            \"title\": \"The Godfather Part II\",\n            \"imageUrl\": \"http://localhost:5000/images/movies/the_godfather_part_ii.jpg\"\n        }\n    ],\n    \"pageNumber\": 1,\n    \"pageSize\": 10,\n    \"totalRecords\": 2,\n    \"totalPages\": 1\n}"
+            },
+            {
+              "name": "404 NotFound Normal",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{localhost}}/api/movies?PageNumber=99",
+                  "host": [
+                    "{{localhost}}"
+                  ],
+                  "path": [
+                    "api",
+                    "movies"
+                  ],
+                  "query": [
+                    {
+                      "key": "PageNumber",
+                      "value": "99",
+                      "description": "The index number for the page of results to return. Defaults to 1",
+                      "type": "text"
+                    },
+                    {
+                      "key": "PageSize",
+                      "value": "",
+                      "description": "The amount of results to return for each page. Defaults to 10",
+                      "type": "text",
+                      "disabled": true
+                    },
+                    {
+                      "key": "SearchTerm",
+                      "value": "",
+                      "description": "The term to search by. if not null the API will only return results either matching or containing the search term. Defaults to null",
+                      "type": "text",
+                      "disabled": true
+                    }
+                  ]
+                }
+              },
+              "status": "Not Found",
+              "code": 404,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/problem+json; charset=utf-8"
+                },
+                {
+                  "key": "Date",
+                  "value": "Fri, 27 Nov 2026 19:48:59 GMT"
+                },
+                {
+                  "key": "Server",
+                  "value": "Kestrel"
+                },
+                {
+                  "key": "Transfer-Encoding",
+                  "value": "chunked"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"type\": \"https://tools.ietf.org/html/rfc9110#section-15.5.5\",\n    \"title\": \"Not Found\",\n    \"status\": 404,\n    \"traceId\": \"00-ea44318f2b64386e20313746a524f1cb-e35c3a212dd22ec0-00\"\n}"
+            },
+            {
+              "name": "404 NotFound W/ Search Filter",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{localhost}}/api/movies?SearchTerm=testSearchTerm",
+                  "host": [
+                    "{{localhost}}"
+                  ],
+                  "path": [
+                    "api",
+                    "movies"
+                  ],
+                  "query": [
+                    {
+                      "key": "PageNumber",
+                      "value": "",
+                      "description": "The index number for the page of results to return. Defaults to 1",
+                      "type": "text",
+                      "disabled": true
+                    },
+                    {
+                      "key": "PageSize",
+                      "value": "",
+                      "description": "The amount of results to return for each page. Defaults to 10",
+                      "type": "text",
+                      "disabled": true
+                    },
+                    {
+                      "key": "SearchTerm",
+                      "value": "testSearchTerm",
+                      "description": "The term to search by. if not null the API will only return results either matching or containing the search term. Defaults to null",
+                      "type": "text"
+                    }
+                  ]
+                }
+              },
+              "status": "Not Found",
+              "code": 404,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/problem+json; charset=utf-8"
+                },
+                {
+                  "key": "Date",
+                  "value": "Fri, 27 Nov 2026 19:49:38 GMT"
+                },
+                {
+                  "key": "Server",
+                  "value": "Kestrel"
+                },
+                {
+                  "key": "Transfer-Encoding",
+                  "value": "chunked"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"type\": \"https://tools.ietf.org/html/rfc9110#section-15.5.5\",\n    \"title\": \"Not Found\",\n    \"status\": 404,\n    \"traceId\": \"00-cd2d3cadb9697541c94de175336da6c6-cd06ba33f201879d-00\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Get movie by title",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{localhost}}/api/movies/:title",
+              "host": [
+                "{{localhost}}"
+              ],
+              "path": [
+                "api",
+                "movies",
+                ":title"
+              ],
+              "variable": [
+                {
+                  "key": "title",
+                  "value": "title",
+                  "description": "The title of the movie to search for. Repository returns first or default where movie title matches title parameter"
+                }
+              ]
+            },
+            "description": "Returns a 404 NotFound result or a 200 OK object result containing the movie DTO"
+          },
+          "response": [
+            {
+              "name": "200 OK",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{localhost}}/api/movies/:title",
+                  "host": [
+                    "{{localhost}}"
+                  ],
+                  "path": [
+                    "api",
+                    "movies",
+                    ":title"
+                  ],
+                  "variable": [
+                    {
+                      "key": "title",
+                      "value": "12 angry men",
+                      "description": "The title of the movie to search for. Repository returns first or default where movie title matches title parameter"
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Date",
+                  "value": "Fri, 27 Nov 2026 19:53:31 GMT"
+                },
+                {
+                  "key": "Server",
+                  "value": "Kestrel"
+                },
+                {
+                  "key": "Transfer-Encoding",
+                  "value": "chunked"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"title\": \"12 Angry Men\",\n    \"imageUrl\": \"http://localhost:5000/images/movies/12_angry_men.jpg\"\n}"
+            },
+            {
+              "name": "404 NotFound",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{localhost}}/api/movies/:title",
+                  "host": [
+                    "{{localhost}}"
+                  ],
+                  "path": [
+                    "api",
+                    "movies",
+                    ":title"
+                  ],
+                  "variable": [
+                    {
+                      "key": "title",
+                      "value": "incorrect movie title",
+                      "description": "The title of the movie to search for. Repository returns first or default where movie title matches title parameter"
+                    }
+                  ]
+                }
+              },
+              "status": "Not Found",
+              "code": 404,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/problem+json; charset=utf-8"
+                },
+                {
+                  "key": "Date",
+                  "value": "Fri, 27 Nov 2026 19:55:07 GMT"
+                },
+                {
+                  "key": "Server",
+                  "value": "Kestrel"
+                },
+                {
+                  "key": "Transfer-Encoding",
+                  "value": "chunked"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"type\": \"https://tools.ietf.org/html/rfc9110#section-15.5.5\",\n    \"title\": \"Not Found\",\n    \"status\": 404,\n    \"traceId\": \"00-0aab910ca7f43ecb4ad438ecfbe34764-c5690483085521f0-00\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "GET TMDB info for movie",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{localhost}}/api/tmdb/:tmdbId",
+              "host": [
+                "{{localhost}}"
+              ],
+              "path": [
+                "api",
+                "tmdb",
+                ":tmdbId"
+              ],
+              "variable": [
+                {
+                  "key": "tmdbId",
+                  "value": "",
+                  "description": "The TMDB movie ID used to look up the movie on the TMDB API"
+                }
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "200 OK",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{localhost}}/api/tmdb/:tmdbId",
+                  "host": [
+                    "{{localhost}}"
+                  ],
+                  "path": [
+                    "api",
+                    "tmdb",
+                    ":tmdbId"
+                  ],
+                  "variable": [
+                    {
+                      "key": "tmdbId",
+                      "value": "278",
+                      "description": "The TMDB movie ID used to look up the movie on the TMDB API"
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Date",
+                  "value": "Mon, 30 Nov 2026 23:24:07 GMT"
+                },
+                {
+                  "key": "Server",
+                  "value": "Kestrel"
+                },
+                {
+                  "key": "Transfer-Encoding",
+                  "value": "chunked"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"overview\": \"Imprisoned in the 1940s for the double murder of his wife and her lover, upstanding banker Andy Dufresne begins a new life at the Shawshank prison, where he puts his accounting skills to work for an amoral warden. During his long stretch in prison, Dufresne comes to be admired by the other inmates -- including an older prisoner named Red -- for his integrity and unquenchable sense of hope.\",\n  \"vote_average\": 8.736\n}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
